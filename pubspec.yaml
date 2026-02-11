@@ -1,0 +1,43 @@
+name: cafeteria_app
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  image_picker: ^0.8.7+6
+  flutter_dotenv: ^5.0.2
+  supabase_flutter: ^2.0.0
+  flutter_native_splash: ^2.4.7
+  provider: ^6.1.2
+  intl: ^0.18.1
+  webview_flutter: ^4.13.1
+  uuid: ^4.5.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - .env
+    - assets/splash/splash_light.png
+    - assets/splash/splash_dark.png 
+
+flutter_native_splash:
+  color: "#faf0ca"       # Light background
+  color_dark: "#0d3b66"  # Dark background
+
+  image: assets/splash/splash_light.png
+  image_dark: assets/splash/splash_dark.png
+
+  android: true
+  ios: true
+  web: false
+   
